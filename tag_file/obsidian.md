@@ -1,0 +1,6 @@
+﻿---
+tag: "#obsidian"
+---
+
+# obsidian
+

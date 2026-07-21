@@ -1,0 +1,6 @@
+---
+tag: "#everything"
+---
+
+# everything
+

@@ -1,0 +1,123 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1744739967543,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1744740186376,
+          "items": [],
+          "title": "APP系统架构"
+        },
+        {
+          "type": "group",
+          "ctime": 1744740109072,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1750632690237,
+              "path": "2025/2025-06-23.md",
+              "subpath": "#APP设计要求分析与追溯 Axure"
+            }
+          ],
+          "title": "APP设计要求"
+        }
+      ],
+      "title": "2025工作"
+    },
+    {
+      "type": "group",
+      "ctime": 1749566959209,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1749567264382,
+          "path": "2025/2025-06-09.md",
+          "subpath": "#hyperlink 双击 打开对应元素的 specification",
+          "title": ""
+        },
+        {
+          "type": "file",
+          "ctime": 1749567300333,
+          "path": "2025/2025-06-09.md",
+          "subpath": "#magicdraw 建立 system engide all 全模型 角色"
+        }
+      ],
+      "title": "MagicDraw"
+    },
+    {
+      "type": "group",
+      "ctime": 1749567050549,
+      "items": [],
+      "title": "sysml"
+    },
+    {
+      "type": "group",
+      "ctime": 1744739981543,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1744739739261,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1744739785695,
+              "path": "2025/2025-04-15.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1744739785695,
+              "path": "2025/2025-04-16.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1744739707646,
+              "path": "obsidian测试/obsidian新仓库的位置.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1744739707646,
+              "path": "obsidian测试/obsidian canvas列举所有的笔记关联.canvas"
+            },
+            {
+              "type": "file",
+              "ctime": 1744739707646,
+              "path": "obsidian测试/obsidian创建链接.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1744739707646,
+              "path": "obsidian测试/obsidian外部链接.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1744741899189,
+              "path": "obsidian测试/obsidian常用快捷方式.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1745360852034,
+              "path": "2025/2025-04-17.md",
+              "subpath": "#test image"
+            }
+          ],
+          "title": "obsidan"
+        },
+        {
+          "type": "group",
+          "ctime": 1750632844045,
+          "items": [],
+          "title": "system"
+        }
+      ],
+      "title": "IT"
+    },
+    {
+      "type": "group",
+      "ctime": 1750632874261,
+      "items": [],
+      "title": "AGI"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+转换工具入口 http://10.128.2.183:8082/system-tool
+1)  必须含有全部角色
+2）只能有L5，不能有L6
+3) UML:CallBehaviour Action 必须有名称
+4) 
+5）导入后 流程ID需要全部清除 后续需要支持重复导入
+6）init final fork joint 控制线看不到

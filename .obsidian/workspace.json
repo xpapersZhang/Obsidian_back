@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "ae56e6d27d73b3d3",
+    "type": "split",
+    "children": [
+      {
+        "id": "de9ffb17eb8eece1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "49473fe9243666da",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2026/2026-7.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2026-7"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f2c8e16a1020d342",
+    "type": "split",
+    "children": [
+      {
+        "id": "2bee8b2a7c9e3038",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc6793f320e67bae",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "6fab41f3f2dd0bbd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2026/2026-7.md",
+                "followCursor": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2026-7 的大纲"
+            }
+          },
+          {
+            "id": "b10c7055baa69cb0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "fb1f3acb90050b64",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#SysML_v2",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 224.5
+  },
+  "right": {
+    "id": "8020a7e72306e306",
+    "type": "split",
+    "children": [
+      {
+        "id": "56f53984e78b894f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3d269dcf2a3dd025",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2026/2026-7.md",
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "2026-7 的反向链接列表"
+            }
+          },
+          {
+            "id": "a641780f5b751bab",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2026/2026-7.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "2026-7 的出链列表"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 326.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "github-sync:Sync with Remote": false
+    }
+  },
+  "active": "bc6793f320e67bae",
+  "lastOpenFiles": [
+    "2026/2026-7.md",
+    "Trae_work/2026-07-11-AI-Agent-AI-编程前沿速览.md",
+    "Trae_work/2026-07-05-ai-agent-ai-coding-brief.md",
+    "Trae_work/2026-06-24-AI-Agent-AI编程日报-多人共享一个 Agent.md",
+    "Trae_work/2026-06-14-AI日报-Agent与AI编程-OpenAI 刷新 Codex 官方产品口径.md",
+    "Trae_work/ai_daily_2026-07-10_agent_coding.md.baiduyun.uploading.cfg",
+    "Trae_work/AI日报-2026-06-17-ARD 规范.md.baiduyun.uploading.cfg",
+    "Trae_work/2026-07-12_AI_Agent_编程日报.md.baiduyun.uploading.cfg",
+    "Trae_work/2026-07-11-AI-Agent-AI-编程前沿速览.md.baiduyun.uploading.cfg",
+    "Trae_work/2026-07-06 AI 日报：AI Agent 与 AI 编程-四象限.md.baiduyun.uploading.cfg",
+    "Trae_work/2026-07-05-ai-agent-ai-coding-brief.md.baiduyun.uploading.cfg",
+    "Trae_work/2026-06-29 AI日报：AI Agent与AI编程.md.baiduyun.uploading.cfg",
+    "Trae_work/2026-06-24-AI-Agent-AI编程日报-多人共享一个 Agent.md.baiduyun.uploading.cfg",
+    "Trae_work/2026-06-14-AI日报-Agent与AI编程-OpenAI 刷新 Codex 官方产品口径.md.baiduyun.uploading.cfg",
+    "agi_resource/ai_agent_daily_2026-06-13.md",
+    "Trae_work/AI日报-2026-06-17-ARD 规范.md",
+    "Trae_work/ai_daily_2026-07-10_agent_coding.md",
+    "Trae_work/2026-07-12_AI_Agent_编程日报.md",
+    "Trae_work/2026-07-06 AI 日报：AI Agent 与 AI 编程-四象限.md",
+    "Trae_work/2026-06-29 AI日报：AI Agent与AI编程.md",
+    "2026/2026-7.md.baiduyun.uploading.cfg",
+    "tag_file/everything.md",
+    "印象笔记/印象笔记使用整理 资料.md",
+    "印象笔记/软件everything软件使用  资料.md",
+    "tag_file/闪电说.md",
+    "tag_file/Codex.md",
+    "resource/Pasted image 20260717075527.png",
+    "2026/2026-6.md",
+    "2024/2024 笔记.md",
+    "2025/2025.md",
+    "2025/prompt/AI 编程导师提示词.md",
+    "2025/2025_MD/SysML v2 研究总结.md",
+    "2025/2025_MD/OCSMP_MBF_Simulation_Exam.md",
+    "tag_file/OCSMP.md",
+    "印象笔记/ocsmp 培训总结.md",
+    "tag/prompt.md",
+    "resource/Pasted image 20260710075148.png",
+    "resource/ScreenClip 2.png",
+    "印象笔记/Raspberry pi-开发资料_files/Image.jpg",
+    "印象笔记/Raspberry pi-开发资料_files/Image [4].jpg",
+    "印象笔记/Raspberry pi-开发资料_files/Image [3].jpg",
+    "印象笔记/Raspberry pi-开发资料_files/Image [2].jpg",
+    "印象笔记/Raspberry pi-开发资料_files/Image [1].jpg",
+    "印象笔记/nanotec的步进电机学习资料_files/Image.jpg",
+    "印象笔记/nanotec的步进电机学习资料_files/Image.png",
+    "未命名.canvas",
+    "obsidian测试/canvas1.canvas",
+    "obsidian测试/obsidian canvas列举所有的笔记关联.canvas"
+  ]
+}

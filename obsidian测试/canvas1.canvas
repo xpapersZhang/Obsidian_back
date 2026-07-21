@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"43385470c884fd20","type":"text","text":"## obsidian Canvas #obsidian","x":-760,"y":-1080,"width":250,"height":60},
+		{"id":"30d5e37f7314e819","type":"file","file":"obsidian测试/obsidian创建链接.md","x":-240,"y":-1160,"width":400,"height":400},
+		{"id":"53efa18cc48527be","type":"file","file":"obsidian测试/obsidian常用快捷方式.md","x":-240,"y":-720,"width":400,"height":400},
+		{"id":"72724864702ba9d5","type":"file","file":"resource/Intro to the SysML v2 Language-Textual Notation.pdf","x":-240,"y":-260,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"9db955ccc25025ec","fromNode":"43385470c884fd20","fromSide":"right","toNode":"30d5e37f7314e819","toSide":"left"}
+	]
+}

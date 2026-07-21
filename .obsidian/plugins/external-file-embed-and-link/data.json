@@ -1,0 +1,25 @@
+{
+  "dragWithCtrl": "default",
+  "dragWithShift": "InlineLinkRelativeToHome",
+  "dragWithCtrlShift": "EmbedRelativeToHome",
+  "enableDragAndDrop": true,
+  "virtualDirectories": {
+    "RedmiBook": {
+      "f9c49e92-dbb7-4d50-b7ee-69262f109c0b": {
+        "path": "E:\\BaiduNetdiskWorkspace\\RedmiBook\\工作日志"
+      }
+    },
+    "Thinkpad": {
+      "f9c49e92-dbb7-4d50-b7ee-69262f109c0b": {
+        "path": "E:\\BaiduNetdiskWorkspace\\thinkpad\\MyObsidian\\MyObsidan"
+      }
+    }
+  },
+  "devices": {
+    "f9c49e92-dbb7-4d50-b7ee-69262f109c0b": {
+      "uuid": "f9c49e92-dbb7-4d50-b7ee-69262f109c0b",
+      "name": "GeekPro",
+      "os": "win32"
+    }
+  }
+}
